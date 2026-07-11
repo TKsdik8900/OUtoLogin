@@ -38,8 +38,8 @@ iOS ではデフォルトブラウザである Safari の拡張機能として�
 
 なお、カスタム JS を導入できる「Tampermonkey」（<a href="https://chromewebstore.google.com/detail/tampermonkey/dhdgffkkebhmkfjojejmpbldmpobfkfo">Chromium</a>, <a href="https://addons.mozilla.org/ja/android/addon/tampermonkey/">Firefox</a>）を活用することもできます。導入方法は通常の PC 版の Tampermonkey と同様なので、ここでは割愛します。この場合は、iOS（手段1・2）と同じく、まず使いたい JS ファイルをダウンロードして中身をコピーし、<code>阪大認証 自動ログイン.js</code> を使いたい場合はスクリプト内部のコードを各自で置き換えてください。
 ## License
-ほぼほぼ AI に放り投げただけなので、パブリックドメインです。どこか別のツールに組み込むなら、何かしら Attribution を表示してもらえると気持ち的には嬉しいですが、お任せします。煮るなり焼くなりご自由にどうぞ。
+ほぼほぼ生成 AI に放り投げただけなので、パブリックドメインです。どこか別のツールに組み込むなら、何かしら Attribution を表示してもらえると気持ち的には嬉しいですが、お任せします。煮るなり焼くなりご自由にどうぞ。
 ## Author
-T.K. (Twitter: <a href="https://x.com/TKpolaris28">@TKpolaris28</a>); supported by Gemini 3.5 Flash.
+T.K. (Twitter: <a href="https://x.com/TKpolaris28">@TKpolaris28</a>)
 ## References
 * <a href="https://chromewebstore.google.com/detail/mnfjlimnjlmnobkebklbikjabpklkogp?utm_source=item-share-cb">OUtoLogin - 阪大システム自動化ツール</a> - Chrome ウェブストア
