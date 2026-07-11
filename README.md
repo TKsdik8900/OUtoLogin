@@ -23,10 +23,10 @@ Extension/    # 各 Release ごとの拡張機能の梱包
 README.md
 ```
 ## How to Use on a Smartphone
-この拡張機能は PC 向けですが、スマートフォンでも使用は可能です。iOS の場合は導入がやや面倒ですが、<code>... > asset > src</code> にあるスクリプトをダウンロードすることで iPhone などでも使用できます。
+この拡張機能は PC 向けですが、スマートフォンでも使用は可能です。iOS の場合は導入がやや面倒ですが、<code>.. > asset > src</code> にあるスクリプトをダウンロードすることで iPhone などでも使用できます。
 ### iOS (Safari)
 iOS ではデフォルトブラウザである Safari の拡張機能として、カスタム CSS や JS を導入できる「<a href="https://apps.apple.com/jp/app/userscripts/id1463298887">Userscripts</a>」がありますので、この拡張機能を活用します。
-1. <code>... > asset > src</code> から、スマホで使いたいスクリプトをダウンロードしてください。
+1. <code>.. > asset > src</code> から、スマホで使いたいスクリプトをダウンロードしてください。
 2. <code>阪大認証 自動ログイン.js</code> を使いたい場合は、当該スクリプト内の <code>YOUR_ID_HERE</code> および <code>YOUR_PASSWORD_HERE</code> を、それぞれ自分の大阪大学個人 ID とパスワードで置き換えてください。
 3. <a href="https://apps.apple.com/jp/app/userscripts/id1463298887">Userscripts</a> をインストールしてください。
 4. Userscripts を開き、「Set Userscripts Directory」を押してスクリプトを格納するディレクトリを選択してください。
